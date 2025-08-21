@@ -2,147 +2,109 @@
 
 ## 📌 Overview
 
-**MemoryOS** is the programmable memory layer for AI — built for continuity, context, and control. It solves one of the biggest limitations of large language models (LLMs): their inability to retain memory across interactions.
+**MemoryOS x 0G** is the programmable memory layer for decentralized AI — built for continuity, context, and control.
 
-With MemoryOS, users can store structured memory — preferences, goals, facts, observations — and reuse them across different AI tools and agents. Our mission is to make memory portable, permissioned, and user-owned.
+AI agents today are stateless: they forget who you are, what you want, and how you work. MemoryOS fixes this by providing a **portable, permissioned memory vault** that persists across apps and agents.
 
-We're also building **Sign in with MemoryOS**, a universal identity and memory interface that allows users to bring their memory into any AI application — enabling interoperability across the LLM ecosystem.
+By leveraging **0G’s decentralized compute, storage, and data availability**, MemoryOS ensures memory is not just persistent — but **verifiable, censorship-resistant, and user-owned.**
 
-“The programmable memory layer for your AI to think in context.”
+> “The programmable memory layer for AI agents on 0G.”
 
 ---
 
 ## ❗ Problem
 
-- 🔁 You repeat yourself every time you switch LLMs
-- 🔒 Your memory isn’t truly owned or controlled by you
-- 🧩 Context is trapped in silos across apps
-- 🚫 No continuity, no personalization across tools
+- 🔁 Agents forget context between interactions
+- 🔒 Memory today is centralized, siloed, and not user-owned
+- 🚫 No personalization or continuity across tools
+- 🧩 Interoperability between LLMs and agents is broken
 
-In the age of context engineering, memory is no longer optional. It’s essential.
+In the decentralized AI era, **memory is the missing layer for continuity and personalization.**
 
 ---
 
 ## 💡 Solution
 
-- 🧠 One memory layer for all your tools
-- 💾 Store preferences, facts, and goals once
-- 🔗 Let AI apps access what’s relevant, when needed
-- 🔐 Fully permissioned and under your control
+**MemoryOS on 0G**:
+
+🧠 One memory vault for all your AI agents
+💾 Store structured context once — reuse everywhere
+🔗 Inject relevant memory into inference and workflows
+🔐 Fully permissioned & secured with decentralized storage
 
 ---
 
 ## 🧠 Core Features
 
-### ✅ Memory Vault
+✅ **Memory Vault** – Structured storage for goals, facts, preferences, instructions — encrypted and decentralized via 0G Storage.
 
-- Store memory types like:
+✅ **Web App + Extension** – Add, edit, and manage memory; ingest from browsing; inject into ChatGPT, Claude, Gemini, or 0G-native AI apps.
 
-  - 🎯 Goals
-  - 🎨 Preferences
-  - 📚 Facts
-  - 👁️ Observations
-  - 🛠️ Instructions
+✅ **0G Integrations** –
 
-- Attach priority levels (Low / Medium / High)
-- Organize by profile (e.g. Work, Personal, Health)
+- **Compute:** Run personalized inference at scale
+- **Storage:** Own & persist encrypted memory
+- **DA:** Sync memory across multi-agent ecosystems
+- **Chain:** Access controls & permissioning via smart contracts
 
-### 🧭 Web App
-
-- Manually add/edit memory entries
-- Manage instructions and files
-- Switch between profiles
-- See which apps accessed memory and when
-
-### 🧩 Chrome Extension
-
-- Ingest context from browsing and online activity
-- Inject memory into ChatGPT and other LLMs
-- Overlay UI for prompt enhancement
-
-### 🔌 Integrations
-
-- Use MemoryOS with:
-
-  - ChatGPT / Claude / Gemini (via prompt injection)
-  - Notion, Telegram, Chrome (via extension)
-  - Any agent via API or MCP
-
-### 🔄 MCP Compatibility
-
-- 🔄 **MCP-native**: MemoryOS can both supply and sync memory across any agent stack
-- Connect a third-party agent as a **memory source**, or serve your memory vault as a **memory sink** for other tools
-
-### 🔐 Memory Ownership
-
-- Your memory is **truly owned, managed, and controlled by you**
-- Each item has visibility scope and access permissions
-- Supports decentralized storage (e.g., Filecoin, Lit Protocol)
+✅ **MCP Compatibility** – Plug-and-play with any AI agent stack; serve as both a memory source and sink.
 
 ---
 
 ## 🚀 How It Works
 
-1. **Ingest**: via browser extension or web app
-2. **Store**: structured memory with type and priority
-3. **Manage**: organize, edit, delete, or tag memories
-4. **Inject**: context auto-applied into AI tools
-5. **Sync**: bidirectional MCP support
+1. **Ingest** → Pull context from user activity (extension, web app, APIs)
+2. **Store** → Encrypted structured memory on **0G Storage**
+3. **Manage** → Edit, delete, tag, and set permissions
+4. **Inject** → Auto-apply context into AI inference with **0G Compute**
+5. **Sync** → Bidirectional updates via MCP + **0G DA**
 
 ---
 
 ## 🎯 Use Cases
 
-- Chat with context-aware assistants that remember you
-- Build agents that act based on long-term goals and preferences
-- Inject relevant memory into writing tools, productivity apps, and health logs
-- Share memory with your own LLM stack
+- Chat assistants that **remember you across sessions**
+- Productivity & health agents that track **long-term goals**
+- Onchain AI tools that **leverage decentralized, verifiable memory**
+- Multi-agent ecosystems with **shared context pools**
 
 ---
 
-## 📈 Why Now
+## 📈 Why 0G + MemoryOS
 
-- 📈 AI agents and LLMs are everywhere — and growing fast
-- 🙋‍♀️ Users want smarter, more personalized assistants
-- 🧠 Memory is key to effective context engineering
-- 🕸️ A shared memory standard unlocks ecosystem scale
+📈 **AI workloads are exploding** — inference + context storage need decentralization
+🙋 **Users want personalization** — memory unlocks it
+🧠 **Context is the new currency** — owning it matters
+🕸️ **0G provides the substrate** — compute, storage, DA, chain for scaling memory
 
 ---
 
 ## 📅 Roadmap
 
-### ✅ Now
+✅ **Now**
 
-- Memory vault web app
+- Web app memory vault
 - Chrome extension (inject + ingest)
-- Manual and API-based memory input
+- API-based memory input
 
-### 🧠 Coming Next
+🧠 **Next (with 0G)**
 
-- Encrypted Filecoin vaults
-- Agent SDKs
-- Multi-agent sync and team profiles
-- Pay-to-store APIs
-
----
-
-## 🧑‍💻 Built By
-
-A team of AI-native builders who’ve lived through the pain of stateless agents:
-
-- 50+ hackathons won
-- Backgrounds in agents, consumer apps.
+- Encrypted Filecoin + 0G Storage integration
+- Smart contract–based permissioning on 0G Chain
+- Multi-agent sync + team profiles powered by 0G DA
+- Pay-to-store & pay-to-compute APIs on 0G
 
 ---
 
 ## 🔗 Demo & Preview
 
-- 🧪 Try the demo: [https://memoryos.vercel.app/](https://memoryos.vercel.app/)
-- 🎥 Watch the walkthrough: [YouTube Demo](https://youtu.be/8Wm2Jwyt5KA)
+🧪 Try the demo: [https://memoryos.vercel.app/](https://memoryos.vercel.app/)
+🎥 Watch the walkthrough: YouTube Demo
 
 ---
 
 ## 💬 Get Involved
 
-- Want to contribute? Build on top? Test early features?
-  Reach out to the team or request access at \[ayushjain2205@gmail.com].
+We’re looking for early builders who want to **bring portable memory into their 0G-native AI agents.**
+
+📩 Reach out: \[[ayushjain2205@gmail.com](mailto:ayushjain2205@gmail.com)]
